@@ -1,0 +1,29 @@
+body {
+    background-color: #f5f5f5;
+}
+
+h1 {
+    color: #0d6efd;
+}
+
+.card {
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.developer-img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+
+.skill-badge {
+    margin: 2px;
+}
+.card img {
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
