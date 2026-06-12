@@ -19,6 +19,23 @@ npm install
 
 npm run dev
 
-## Screenshot
+# FlexZone Fitness Scheduler
 
-(Add screenshot here) 
+## Overview
+
+A Vue.js application for managing fitness class schedules.
+
+## Features
+
+- Add new fitness sessions
+- Delete sessions
+- Validation for required fields
+- Dynamic session count
+- Empty state message
+
+## Installation
+
+```bash
+npm install
+npm run dev
+```  
